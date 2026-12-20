@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "Maya",
+    "projects": [
+      {
+        "id": 1,
+        "title": "Budget App",
+        "tasks": [
+          {
+            "id": 1,
+            "title": "Add expense tracker",
+            "completed": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Leo",
+    "projects": [
+      {
+        "id": 1,
+        "title": "Habit Tracker",
+        "tasks": [
+          {
+            "id": 1,
+            "title": "Build streak counter",
+            "completed": false
+          }
+        ]
+      }
+    ]
+  }
+]
